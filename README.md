@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0621-task-scheduler](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0621-task-scheduler) |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0605-can-place-flowers](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0621-task-scheduler) |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 | [0733-flood-fill](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0746-min-cost-climbing-stairs) |
 | [0994-rotting-oranges](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0994-rotting-oranges) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0383-ransom-note) |
 | [0402-remove-k-digits](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0402-remove-k-digits) |
 | [0443-string-compression](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0443-string-compression) |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 | [1021-remove-outermost-parentheses](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0621-task-scheduler](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0621-task-scheduler) |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2336-smallest-number-in-infinite-set) |
 ## Quickselect
 |  |
@@ -256,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0383-ransom-note) |
 | [0621-task-scheduler](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0621-task-scheduler) |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 | [1189-maximum-number-of-balloons](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [1207-unique-number-of-occurrences](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1207-unique-number-of-occurrences) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
@@ -282,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0383-ransom-note) |
 | [0621-task-scheduler](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0621-task-scheduler) |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 | [1189-maximum-number-of-balloons](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1189-maximum-number-of-balloons) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1657-determine-if-two-strings-are-close) |
 ## Enumeration
@@ -436,4 +442,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0572-subtree-of-another-tree) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
+## Bucket Sort
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
