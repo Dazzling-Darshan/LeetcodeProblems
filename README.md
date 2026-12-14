@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0222-count-complete-tree-nodes) |
 | [0338-counting-bits](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0338-counting-bits) |
+| [0693-binary-number-with-alternating-bits](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0693-binary-number-with-alternating-bits) |
 ## Tree
 |  |
 | ------- |
