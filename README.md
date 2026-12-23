@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0445-add-two-numbers-ii](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0445-add-two-numbers-ii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1344-angle-between-hands-of-a-clock) |
+| [2409-count-days-spent-together](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2409-count-days-spent-together) |
 | [2929-distribute-candies-among-children-ii](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2929-distribute-candies-among-children-ii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/3536-maximum-product-of-two-digits) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2390-removing-stars-from-a-string) |
+| [2409-count-days-spent-together](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2409-count-days-spent-together) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 ## Greedy
 |  |
