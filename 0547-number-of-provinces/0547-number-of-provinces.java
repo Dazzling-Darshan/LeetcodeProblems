@@ -2,6 +2,22 @@ class Solution {
     public int findCircleNum(int[][] isConnected) {
         
         int n = isConnected.length;
+
+        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
+
+        for(int i=0;i<n;i++){
+            adj.add(new ArrayList<>());
+        }
+
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                if(isConnected[i][j]==1 && i!=j){
+                    adj.get(i).add(j);
+                    adj.get(j).add(i);
+                }
+            }
+        }
+
         boolean[] visited = new boolean[n];
 
         int count = 0;
@@ -9,19 +25,18 @@ class Solution {
         for(int i=0;i<n;i++){
             if(!visited[i]){
                 count++;
-                dfs(i,isConnected ,visited);
+                dfs(i,adj ,visited);
             }
         }
         return count;
     }
 
-    public void dfs(int city, int[][] isConnected, boolean[] visited){
+    public void dfs(int city,ArrayList<ArrayList<Integer>> adj , boolean[] visited){
 
             visited[city] = true;
-            for(int j=0;j<isConnected.length;j++){
-                if(isConnected[city][j] == 1 && !visited[j]){
-                    dfs(j, isConnected, visited);
-                }
+            for(int i : adj.get(city)){
+                    if(!visited[i])
+                        dfs(i, adj, visited);
             }
     }
 }
