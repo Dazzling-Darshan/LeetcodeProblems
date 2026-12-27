@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0994-rotting-oranges) |
 | [2352-equal-row-and-column-pairs](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/2352-equal-row-and-column-pairs) |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0199-binary-tree-right-side-view](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0437-path-sum-iii](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0543-diameter-of-binary-tree) |
@@ -377,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0733-flood-fill) |
@@ -447,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Dazzling-Darshan/LeetcodeProblems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
