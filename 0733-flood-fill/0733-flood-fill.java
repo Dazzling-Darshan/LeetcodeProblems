@@ -13,31 +13,24 @@ class Solution {
         return image;
     }
 
-    public void dfs(int[][] image, int row, int col,
+    public void dfs(int[][] image, int i, int j,
                     int oldColor, int newColor) {
 
-        image[row][col] = newColor;
+        int row = image.length;
+        int col = image[0].length;
 
-        int[][] directions = {
-            {-1, 0},
-            {1, 0},
-            {0, -1},
-            {0, 1}
-        };
+        if (i < 0 || j < 0 ||
+            i >= row || j >= col ||
+            image[i][j] != oldColor) {
 
-        for (int[] direction : directions) {
-
-            int newRow = row + direction[0];
-            int newCol = col + direction[1];
-
-            if (newRow >= 0 &&
-                newRow < image.length &&
-                newCol >= 0 &&
-                newCol < image[0].length &&
-                image[newRow][newCol] == oldColor) {
-
-                dfs(image, newRow, newCol, oldColor, newColor);
-            }
+            return;
         }
+        image[i][j] = newColor;
+
+        dfs(image,i-1,j,oldColor,newColor);
+        dfs(image,i+1,j,oldColor,newColor);
+        dfs(image,i,j-1,oldColor,newColor);
+        dfs(image,i,j+1,oldColor,newColor);
+        
     }
 }
